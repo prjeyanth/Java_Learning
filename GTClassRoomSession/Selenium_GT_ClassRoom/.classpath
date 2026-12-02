@@ -7,5 +7,6 @@
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
 	<classpathentry kind="lib" path="Library/selenium-server-4.11.0.jar"/>
+	<classpathentry kind="lib" path="Jars/commons-io-2.22.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

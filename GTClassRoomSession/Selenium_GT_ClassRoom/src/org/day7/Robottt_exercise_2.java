@@ -1,0 +1,70 @@
+package org.day7;
+
+import java.awt.AWTException;
+import java.awt.Robot;
+import java.awt.event.KeyEvent;
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+
+
+public class Robottt_exercise_2 {
+	
+	public void robotkey_down() throws AWTException {
+		Robot r1 = new Robot(); r1.keyPress(KeyEvent.VK_DOWN); r1.keyRelease(KeyEvent.VK_DOWN);
+	}
+	
+	public void robotkey_enter() throws AWTException {
+		Robot r2=new Robot(); r2.keyPress(KeyEvent.VK_ENTER); r2.keyRelease(KeyEvent.VK_ENTER);
+	}
+	
+	public void robotkey_cut() throws AWTException {
+		Robot r3=new Robot();r3.keyPress(KeyEvent.VK_CONTROL); r3.keyPress(KeyEvent.VK_X); r3.keyRelease(KeyEvent.VK_CONTROL);r3.keyRelease(KeyEvent.VK_X);
+	}
+	
+	public void robotkey_copy() throws AWTException {
+		Robot r4=new Robot(); r4.keyPress(KeyEvent.VK_CONTROL); r4.keyPress(KeyEvent.VK_C); r4.keyRelease(KeyEvent.VK_CONTROL); r4.keyRelease(KeyEvent.VK_C);
+	}
+	
+	public void robotkey_paste() throws AWTException {
+		Robot r5=new Robot(); r5.keyPress(KeyEvent.VK_CONTROL); r5.keyPress(KeyEvent.VK_V); r5.keyRelease(KeyEvent.VK_CONTROL); r5.keyRelease(KeyEvent.VK_V);
+	}
+	
+	public void robotkey_tab() throws AWTException {
+		Robot r6=new Robot(); r6.keyPress(KeyEvent.VK_TAB); r6.keyRelease(KeyEvent.VK_TAB);
+	}
+
+	public static void main(String[] args) throws AWTException, InterruptedException {
+		
+		Robottt_exercise_2 kb= new Robottt_exercise_2();
+		
+		WebDriver driver = new ChromeDriver(); driver.manage().window().maximize(); driver.get("https://www.automationexercise.com/login");driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		WebElement email = driver.findElement(By.name("email")); email.sendKeys("rooban");
+		
+		//Initiating Actions
+		Actions a = new Actions(driver);
+		
+		a.doubleClick(email).contextClick(email).perform();
+		
+		for(int i=0;i<4;i++) {
+			kb.robotkey_down();
+		}
+		kb.robotkey_enter();
+		
+		WebElement pswd = driver.findElement(By.name("password"));
+		pswd.sendKeys("123456");
+		
+		WebElement SignupName = driver.findElement(By.xpath("//input[@data-qa='signup-name']"));
+		for(int i=0;i<2;i++) {
+			kb.robotkey_tab();
+		}	
+		kb.robotkey_paste();
+		
+		
+	}
+
+}

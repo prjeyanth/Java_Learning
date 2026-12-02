@@ -87,3 +87,521 @@
 2026-10-26 06:23:39.727: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-10-26 06:23:39.727: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-10-26 10:00:31.106: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:08:46.904: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:08:46.904: [INFO] Profiles total count: 1
+2026-10-28 05:08:46.904: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:08:46.904: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:08:46.904: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:08:46.904: [INFO] OnDoneLoading sync enabled: 0
+2026-10-28 05:08:46.904: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-28 05:08:46.904: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-28 05:08:46.904: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:08:50.549: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:44:32.445: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:44:32.445: [INFO] Profiles total count: 1
+2026-10-28 05:44:32.445: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:44:32.445: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:44:32.445: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:44:32.445: [INFO] OnDoneLoading sync enabled: 0
+2026-10-28 05:44:32.445: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-28 05:44:32.445: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-28 05:44:32.445: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:44:33.737: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:44:34.871: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:44:34.871: [INFO] Profiles total count: 1
+2026-10-28 05:44:34.871: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:44:34.871: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:44:34.871: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:44:34.871: [INFO] OnDoneLoading sync enabled: 0
+2026-10-28 05:44:34.871: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-28 05:44:34.871: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-28 05:44:34.871: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:44:34.965: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:44:41.328: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:44:41.328: [INFO] Profiles total count: 1
+2026-10-28 05:44:41.328: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:44:41.328: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 05:44:41.328: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 05:44:41.328: [INFO] OnDoneLoading sync enabled: 0
+2026-10-28 05:44:41.328: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-28 05:44:41.328: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-28 05:44:41.328: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 05:44:41.480: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 07:17:31.460: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 07:17:31.460: [INFO] Profiles total count: 1
+2026-10-28 07:17:31.460: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 07:17:31.460: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-28 07:17:31.460: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-28 07:17:31.460: [INFO] OnDoneLoading sync enabled: 0
+2026-10-28 07:17:31.460: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-28 07:17:31.460: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-28 07:17:31.460: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-28 10:28:18.786: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:49:50.404: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:49:50.404: [INFO] Profiles total count: 1
+2026-10-29 06:49:50.404: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:49:50.404: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:49:50.404: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:49:50.404: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 06:49:50.404: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 06:49:50.404: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 06:49:50.404: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:49:55.963: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:50:10.616: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:50:10.616: [INFO] Profiles total count: 1
+2026-10-29 06:50:10.616: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:50:10.616: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:50:10.616: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:50:10.616: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 06:50:10.616: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 06:50:10.616: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 06:50:10.616: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:50:44.289: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:51:10.742: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:51:10.742: [INFO] Profiles total count: 1
+2026-10-29 06:51:10.742: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:51:10.742: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:51:10.742: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:51:10.742: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 06:51:10.742: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 06:51:10.742: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 06:51:10.742: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:51:28.843: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:51:46.138: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:51:46.138: [INFO] Profiles total count: 1
+2026-10-29 06:51:46.138: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:51:46.138: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:51:46.138: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:51:46.138: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 06:51:46.138: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 06:51:46.138: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 06:51:46.138: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:51:50.545: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:55:20.629: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:55:20.629: [INFO] Profiles total count: 1
+2026-10-29 06:55:20.630: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:55:20.630: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 06:55:20.630: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 06:55:20.630: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 06:55:20.630: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 06:55:20.630: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 06:55:20.630: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 06:55:24.028: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:01:13.988: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:01:13.988: [INFO] Profiles total count: 1
+2026-10-29 07:01:13.988: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:01:13.988: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:01:13.988: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:01:13.988: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 07:01:13.988: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 07:01:13.988: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 07:01:13.988: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:01:36.278: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:01:47.576: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:01:47.576: [INFO] Profiles total count: 1
+2026-10-29 07:01:47.576: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:01:47.576: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:01:47.576: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:01:47.576: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 07:01:47.576: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 07:01:47.576: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 07:01:47.576: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:01:59.970: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:02:25.482: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:02:25.482: [INFO] Profiles total count: 1
+2026-10-29 07:02:25.482: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:02:25.482: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:02:25.482: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:02:25.482: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 07:02:25.482: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 07:02:25.482: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 07:02:25.482: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:09:34.958: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 07:13:38.695: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:13:38.695: [INFO] Profiles total count: 1
+2026-10-29 07:13:38.695: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:13:38.695: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 07:13:38.695: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 07:13:38.695: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 07:13:38.695: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 07:13:38.695: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 07:13:38.695: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:06:53.308: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 13:11:02.616: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:11:02.616: [INFO] Profiles total count: 1
+2026-10-29 13:11:02.616: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 13:11:02.616: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 13:11:02.616: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 13:11:02.616: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 13:11:02.616: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 13:11:02.616: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 13:11:02.616: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:37:25.602: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:38:28.689: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:38:28.689: [INFO] Profiles total count: 1
+2026-10-29 14:38:28.689: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:38:28.689: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:38:28.689: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:38:28.689: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 14:38:28.689: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 14:38:28.689: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 14:38:28.689: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:45:56.628: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:47:31.712: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:47:31.712: [INFO] Profiles total count: 1
+2026-10-29 14:47:31.712: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:47:31.713: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:47:31.713: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:47:31.713: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 14:47:31.713: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 14:47:31.713: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 14:47:31.713: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:48:53.789: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:49:14.065: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:49:14.065: [INFO] Profiles total count: 1
+2026-10-29 14:49:14.065: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:49:14.065: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:49:14.065: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:49:14.065: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 14:49:14.065: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 14:49:14.065: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 14:49:14.065: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:52:21.970: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:53:58.377: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:53:58.377: [INFO] Profiles total count: 1
+2026-10-29 14:53:58.377: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:53:58.377: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:53:58.377: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:53:58.377: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 14:53:58.377: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 14:53:58.377: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 14:53:58.377: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:54:04.012: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:54:21.134: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:54:21.134: [INFO] Profiles total count: 1
+2026-10-29 14:54:21.134: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:54:21.134: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-29 14:54:21.134: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-29 14:54:21.134: [INFO] OnDoneLoading sync enabled: 0
+2026-10-29 14:54:21.134: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-29 14:54:21.134: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-29 14:54:21.134: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-29 14:54:26.013: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:25:49.332: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:25:49.332: [INFO] Profiles total count: 1
+2026-10-31 06:25:49.333: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-31 06:25:49.333: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:25:49.333: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-13T00:40:15.715Z
+2026-10-31 06:25:49.333: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 06:25:49.333: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 06:25:49.333: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 06:25:49.333: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:26:04.624: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:37:52.503: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:37:52.503: [INFO] Profiles total count: 1
+2026-10-31 06:37:52.503: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 06:37:52.503: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:37:52.504: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 06:37:52.504: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 06:37:52.504: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 06:37:52.504: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 06:37:52.504: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:40:18.073: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:45:10.088: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:45:10.088: [INFO] Profiles total count: 1
+2026-10-31 06:45:10.088: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 06:45:10.088: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:45:10.088: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 06:45:10.088: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 06:45:10.088: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 06:45:10.088: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 06:45:10.088: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:57:04.600: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:57:47.790: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:57:47.790: [INFO] Profiles total count: 1
+2026-10-31 06:57:47.791: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 06:57:47.791: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 06:57:47.791: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 06:57:47.791: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 06:57:47.791: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 06:57:47.791: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 06:57:47.791: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:58:30.382: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 07:25:15.063: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 07:25:15.063: [INFO] Profiles total count: 1
+2026-10-31 07:25:15.063: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 07:25:15.063: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 07:25:15.063: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 07:25:15.063: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 07:25:15.063: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 07:25:15.063: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 07:25:15.063: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 07:26:26.555: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 07:32:10.405: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 07:32:10.405: [INFO] Profiles total count: 1
+2026-10-31 07:32:10.405: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 07:32:10.405: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 07:32:10.405: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 07:32:10.405: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 07:32:10.405: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 07:32:10.405: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 07:32:10.405: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 07:33:58.486: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 07:48:21.207: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 07:48:21.207: [INFO] Profiles total count: 1
+2026-10-31 07:48:21.207: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 07:48:21.207: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 07:48:21.207: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-10-31 07:48:21.207: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 07:48:21.207: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 07:48:21.207: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 07:48:21.207: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 07:48:59.947: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-01 06:37:06.566: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-01 06:37:06.566: [INFO] Profiles total count: 1
+2026-11-01 06:37:06.566: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-01 06:37:06.566: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-01 06:37:06.566: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-01 06:37:06.566: [INFO] OnDoneLoading sync enabled: 0
+2026-11-01 06:37:06.566: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-01 06:37:06.566: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-01 06:37:06.566: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 07:11:53.165: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-04 07:11:53.165: [INFO] Profiles total count: 1
+2026-11-04 07:11:53.165: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-04 07:11:53.165: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-04 07:11:53.165: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-04 07:11:53.165: [INFO] OnDoneLoading sync enabled: 0
+2026-11-04 07:11:53.165: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-04 07:11:53.165: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-04 07:11:53.165: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-04 07:17:09.609: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 07:17:44.654: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 07:17:44.654: [INFO] Profiles total count: 1
+2026-11-10 07:17:44.654: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 07:17:44.654: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 07:17:44.654: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 07:17:44.654: [INFO] OnDoneLoading sync enabled: 0
+2026-11-10 07:17:44.654: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-10 07:17:44.654: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-10 07:17:44.654: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 07:24:19.004: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 12:08:21.221: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 12:08:21.221: [INFO] Profiles total count: 1
+2026-11-10 12:08:21.221: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 12:08:21.221: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 12:08:21.221: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 12:08:21.221: [INFO] OnDoneLoading sync enabled: 0
+2026-11-10 12:08:21.221: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-10 12:08:21.221: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-10 12:08:21.221: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 12:51:56.067: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 12:52:13.141: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 12:52:13.141: [INFO] Profiles total count: 1
+2026-11-10 12:52:13.141: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 12:52:13.141: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 12:52:13.141: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 12:52:13.141: [INFO] OnDoneLoading sync enabled: 0
+2026-11-10 12:52:13.141: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-10 12:52:13.141: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-10 12:52:13.141: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 13:02:34.662: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 13:06:11.212: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 13:06:11.212: [INFO] Profiles total count: 1
+2026-11-10 13:06:11.212: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 13:06:11.212: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 13:06:11.212: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 13:06:11.212: [INFO] OnDoneLoading sync enabled: 0
+2026-11-10 13:06:11.212: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-10 13:06:11.212: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-10 13:06:11.212: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 13:19:03.617: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 13:26:50.267: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 13:26:50.267: [INFO] Profiles total count: 1
+2026-11-10 13:26:50.267: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 13:26:50.267: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 13:26:50.267: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-10 13:26:50.267: [INFO] OnDoneLoading sync enabled: 0
+2026-11-10 13:26:50.267: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-10 13:26:50.267: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-10 13:26:50.267: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 13:26:54.108: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 12:43:15.616: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 12:43:15.616: [INFO] Profiles total count: 1
+2026-11-11 12:43:15.616: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 12:43:15.616: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 12:43:15.616: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 12:43:15.616: [INFO] OnDoneLoading sync enabled: 0
+2026-11-11 12:43:15.616: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-11 12:43:15.616: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-11 12:43:15.616: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 12:43:18.180: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 12:52:58.174: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 12:52:58.174: [INFO] Profiles total count: 1
+2026-11-11 12:52:58.174: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 12:52:58.174: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 12:52:58.174: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 12:52:58.174: [INFO] OnDoneLoading sync enabled: 0
+2026-11-11 12:52:58.174: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-11 12:52:58.174: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-11 12:52:58.174: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 12:53:19.106: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 12:56:01.019: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 12:56:01.019: [INFO] Profiles total count: 1
+2026-11-11 12:56:01.019: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 12:56:01.019: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 12:56:01.019: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 12:56:01.019: [INFO] OnDoneLoading sync enabled: 0
+2026-11-11 12:56:01.019: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-11 12:56:01.019: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-11 12:56:01.019: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 12:59:38.011: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 13:00:05.946: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 13:00:05.946: [INFO] Profiles total count: 1
+2026-11-11 13:00:05.946: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 13:00:05.946: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 13:00:05.946: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 13:00:05.946: [INFO] OnDoneLoading sync enabled: 0
+2026-11-11 13:00:05.946: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-11 13:00:05.946: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-11 13:00:05.946: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 13:02:05.501: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-11 13:02:45.497: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 13:02:45.497: [INFO] Profiles total count: 1
+2026-11-11 13:02:45.497: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 13:02:45.497: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-11 13:02:45.497: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-11 13:02:45.497: [INFO] OnDoneLoading sync enabled: 0
+2026-11-11 13:02:45.497: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-11 13:02:45.497: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-11 13:02:45.497: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-12 03:41:04.789: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-12 13:14:30.183: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-12 13:14:30.183: [INFO] Profiles total count: 1
+2026-11-12 13:14:30.183: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-12 13:14:30.183: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-12 13:14:30.183: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-12 13:14:30.183: [INFO] OnDoneLoading sync enabled: 0
+2026-11-12 13:14:30.183: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-12 13:14:30.183: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-12 13:14:30.183: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-12 13:23:10.705: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-13 05:31:24.426: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-13 05:31:24.426: [INFO] Profiles total count: 1
+2026-11-13 05:31:24.426: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-13 05:31:24.426: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-13 05:31:24.426: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-13 05:31:24.426: [INFO] OnDoneLoading sync enabled: 0
+2026-11-13 05:31:24.426: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-13 05:31:24.426: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-13 05:31:24.426: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-13 05:33:24.001: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-13 05:41:55.131: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-13 05:41:55.131: [INFO] Profiles total count: 1
+2026-11-13 05:41:55.131: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-13 05:41:55.131: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-13 05:41:55.131: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-13 05:41:55.131: [INFO] OnDoneLoading sync enabled: 0
+2026-11-13 05:41:55.131: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-13 05:41:55.131: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-13 05:41:55.131: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-13 11:58:05.520: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 01:32:40.926: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 01:32:40.926: [INFO] Profiles total count: 1
+2026-11-18 01:32:40.926: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-18 01:32:40.926: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 01:32:40.926: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-18 01:32:40.926: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 01:32:40.926: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 01:32:40.926: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 01:32:40.926: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 01:37:06.685: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:37:36.653: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:37:36.653: [INFO] Profiles total count: 1
+2026-11-18 02:37:36.653: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-18 02:37:36.653: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:37:36.653: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-18 02:37:36.653: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 02:37:36.653: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 02:37:36.653: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 02:37:36.653: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 04:06:09.476: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 07:32:52.183: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 07:32:52.183: [INFO] Profiles total count: 1
+2026-11-18 07:32:52.183: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-18 07:32:52.183: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 07:32:52.183: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-18 07:32:52.183: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 07:32:52.183: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 07:32:52.183: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 07:32:52.183: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 16:42:39.483: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 06:34:43.921: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 06:34:43.921: [INFO] Profiles total count: 1
+2026-11-19 06:34:43.921: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-19 06:34:43.921: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 06:34:43.921: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-19 06:34:43.921: [INFO] OnDoneLoading sync enabled: 0
+2026-11-19 06:34:43.921: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-19 06:34:43.921: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-19 06:34:43.921: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 06:34:46.998: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 08:56:04.204: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 08:56:04.204: [INFO] Profiles total count: 1
+2026-11-19 08:56:04.204: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-19 08:56:04.204: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 08:56:04.204: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-19 08:56:04.204: [INFO] OnDoneLoading sync enabled: 0
+2026-11-19 08:56:04.204: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-19 08:56:04.204: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-19 08:56:04.204: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 10:01:15.793: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 06:34:40.565: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 06:34:40.565: [INFO] Profiles total count: 1
+2026-11-20 06:34:40.565: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 06:34:40.565: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 06:34:40.565: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 06:34:40.565: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 06:34:40.565: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 06:34:40.565: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 06:34:40.565: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 06:34:40.665: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 06:40:26.315: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 06:40:26.315: [INFO] Profiles total count: 1
+2026-11-20 06:40:26.315: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 06:40:26.315: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 06:40:26.315: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 06:40:26.315: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 06:40:26.315: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 06:40:26.315: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 06:40:26.315: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 06:50:58.627: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 07:02:02.702: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 07:02:02.702: [INFO] Profiles total count: 1
+2026-11-20 07:02:02.702: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 07:02:02.702: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 07:02:02.702: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 07:02:02.702: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 07:02:02.702: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 07:02:02.702: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 07:02:02.702: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 11:19:03.685: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 11:20:45.324: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 11:20:45.324: [INFO] Profiles total count: 1
+2026-11-20 11:20:45.324: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 11:20:45.324: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 11:20:45.324: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-20 11:20:45.324: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 11:20:45.324: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 11:20:45.324: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 11:20:45.324: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 11:20:51.323: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-22 12:06:59.866: [INFO] CurrentProfilePath: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-22 12:06:59.866: [INFO] Profiles total count: 1
+2026-11-22 12:06:59.866: [INFO] Profile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-22 12:06:59.866: [INFO] LastUsedProfileDir: C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-22 12:06:59.866: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Rooban\eclipse-workspace\GTClassRoomSession\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-31T06:26:04.116Z
+2026-11-22 12:06:59.866: [INFO] OnDoneLoading sync enabled: 0
+2026-11-22 12:06:59.866: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-22 12:06:59.866: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-22 12:06:59.866: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
