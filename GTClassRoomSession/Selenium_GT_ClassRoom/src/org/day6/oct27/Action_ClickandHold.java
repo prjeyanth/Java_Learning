@@ -1,4 +1,4 @@
-package org.day6;
+package org.day6.oct27;
 
 import java.time.Duration;
 import java.util.List;
