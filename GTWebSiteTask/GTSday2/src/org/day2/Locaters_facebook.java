@@ -1,18 +1,16 @@
 package org.day2;
 
+/*
+QUESTION 1 ---------- URL : https://www.facebook.com/
+NOTE: Enter Email or Phone and Password.
+*/
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 public class Locaters_facebook {
-
-	/*
-	 * QUESTION 1 ---------- URL : https://www.facebook.com/
-	 * 
-	 * NOTE: Enter Email or Phone and Password.
-	 */
-	
 	public static void main(String[] args) {
 		
 		WebDriver driver = new ChromeDriver();

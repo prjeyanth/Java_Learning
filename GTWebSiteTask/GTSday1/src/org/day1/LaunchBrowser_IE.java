@@ -1,18 +1,20 @@
 package org.day1;
 
+/*
+Launch the below URL's in IE browser:
+--------------------------------------
+1.Greens technologys - http://www.greenstechnologys.com/
+2.DemoQa Registration http://demo.automationtesting.in/Register.html
+3.Greens technologys - http://www.greenstechnologys.com/
+4.Greens technologys- http://greenstech.in/selenium-course-content.html
+*/
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 
 public class LaunchBrowser_IE {
 
-	static /*Launch the below URL's in IE browser:
---------------------------------------
-	1.Greens technologys - http://www.greenstechnologys.com/
-	2.DemoQa Registration http://demo.automationtesting.in/Register.html
-	3.Greens technologys - http://www.greenstechnologys.com/
-        4.Greens technologys- http://greenstech.in/selenium-course-content.html */
-		
-		WebDriver driver;
+	static WebDriver driver;
 	public void greenstech() {
 		driver.get("http://www.greenstechnologys.com/");
 	}

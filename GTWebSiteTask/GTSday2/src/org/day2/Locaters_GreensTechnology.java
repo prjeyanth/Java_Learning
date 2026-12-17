@@ -1,5 +1,11 @@
 package org.day2;
 
+/* QUESTION 3
+----------
+URL : https://www.google.com/
+NOTE: Enter GreensTechnology
+*/ 
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -7,11 +13,6 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class Locaters_GreensTechnology {
 
-	/* QUESTION 3
-	----------
-	URL : https://www.google.com/
-
-	NOTE: Enter GreensTechnology*/ 
 	public static void main(String[] args) {
 		
 		WebDriver driver=new ChromeDriver();

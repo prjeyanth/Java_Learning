@@ -1,19 +1,21 @@
 package org.day1;
 
+/*
+Launch the below URL's in firefox browser:
+-------------------------------------------
+1.Greens technologys - http://www.greenstechnologys.com/
+2.Facebook - https://www.facebook.com/
+3.Amazon - https://www.amazon.in
+4.Greens technologys-https://greenstech.in/selenium-course-content.html 
+*/
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
 
 public class LaunchBrowser_Firefox {
 
-	static /* Launch the below URL's in firefox browser:
--------------------------------------------
-	1.Greens technologys - http://www.greenstechnologys.com/
-	2.Facebook - https://www.facebook.com/
-        3.Amazon - https://www.amazon.in
-	4.Greens technologys-https://greenstech.in/selenium-course-content.html */
-	
-	WebDriver driver;
+	static WebDriver driver;
 	
 	public void greenstech() {
 		driver.get("http://www.greenstechnologys.com/");
